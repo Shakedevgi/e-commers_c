@@ -1,0 +1,14 @@
+# Ignore Visual Studio files
+.vs/
+*.vscode/
+*.user
+*.suo
+
+# Ignore build outputs
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.idb
+*.ipch
